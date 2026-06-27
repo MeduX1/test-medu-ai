@@ -1,0 +1,13 @@
+def divide(a, b):
+    return a / b
+
+def get_user(user_id):
+    query = f"SELECT * FROM users WHERE id = {user_id}"
+    return query
+
+passwords = ["admin123", "password123"]
+
+def calculate(x, y):
+    result = x/y
+    print(result)
+    return result
