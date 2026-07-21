@@ -17,3 +17,4 @@ def add(a, b): return a+b
 def power(a, b): return a**b
 def cube(n): return n**3
 def square(n): return n**2
+def modulo(a, b): return a % b
