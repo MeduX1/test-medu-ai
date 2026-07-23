@@ -23,3 +23,4 @@ def triple(n): return n*3
 def halve(n): return n/2
 def cube(n): return n**3
 def cube(n): return n**3
+def negate(n): return -n
